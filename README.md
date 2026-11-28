@@ -20,14 +20,14 @@ brew tap skyxim/tap
 
 | 名称 | 说明 | 安装命令 |
 | --- | --- | --- |
-| Mosa | macOS 26+ Apple Silicon 原生极速截屏、OCR 与本地 AI 隐私打码工具（GPLv3，待首个正式版 Release 发布后由 CI 自动同步） | `brew install --cask --no-quarantine skyxim/tap/mosa` |
+| Blink | macOS 26+ Apple Silicon 原生极速截屏与贴图软件，内置 OCR 与可选智能隐私打码（GPLv3，待首个正式版 Release 发布后由 CI 自动同步） | `brew install --cask --no-quarantine skyxim/tap/blink` |
 
-> **关于 ad-hoc 签名应用**：开源分发的 macOS 应用（如 Mosa）采用 ad-hoc 签名且未经 Apple 公证。安装时建议附加 `--no-quarantine`；若首次启动遇到 Gatekeeper 提示，可执行 `xattr -cr /Applications/Mosa.app`。
+> **关于 ad-hoc 签名应用**：开源分发的 macOS 应用（如 Blink）采用 ad-hoc 签名且未经 Apple 公证。安装时建议附加 `--no-quarantine`；若首次启动遇到 Gatekeeper 提示，可执行 `xattr -cr /Applications/Blink.app`。
 
 ## 更新软件
 
 ```bash
 brew update
 brew upgrade skyxim/tap/agent-switch
-brew upgrade --cask skyxim/tap/mosa
+brew upgrade --cask skyxim/tap/blink
 ```
