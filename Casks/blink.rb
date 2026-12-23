@@ -1,8 +1,10 @@
 cask "blink" do
-  version "0.1.0"
-  sha256 "00d6d7724ccec89ff6f65133742564740282cfdaac03e08ecd5235a995180598"
+  arch arm: "arm64"
 
-  url "https://github.com/Skyxim/Blink/releases/download/v#{version}/Blink-#{version}-arm64.dmg"
+  version "0.1.1"
+  sha256 "672e936870958b7b993534a3d47fd50ece7e3e3e928c9e3006ca0dea36911b59"
+
+  url "https://github.com/Skyxim/Blink/releases/download/v#{version}/Blink-#{version}-#{arch}.dmg"
   name "Blink"
   desc "Native macOS screenshot, OCR, and local AI privacy redaction tool"
   homepage "https://github.com/Skyxim/Blink"
