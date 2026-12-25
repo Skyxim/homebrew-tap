@@ -1,8 +1,8 @@
 cask "blink" do
   arch arm: "arm64"
 
-  version "0.1.2"
-  sha256 "5f67b7e24edaa9448df38f5d9c633826ee9e60737685b25ea3e2dc4c78452d57"
+  version "0.1.3"
+  sha256 "8abd846ab6321ff72d6b166ae6cd8eb7ac2cec1a8d6013b9acbaa8fdd7182323"
 
   url "https://github.com/Skyxim/Blink/releases/download/v#{version}/Blink-#{version}-#{arch}.dmg"
   name "Blink"
