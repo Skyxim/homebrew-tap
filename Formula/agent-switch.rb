@@ -1,28 +1,28 @@
 class AgentSwitch < Formula
   desc "Fast, encrypted CLI switcher for AI agent credentials (Codex & Antigravity)"
   homepage "https://github.com/Skyxim/agent-switch"
-  version "1.1.4"
+  version "1.1.5"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Skyxim/agent-switch/releases/download/v#{version}/ags-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "94fb06261b9d8d240565168573d493b7dd96136950d6780c21b03dbede120d2d"
+      sha256 "e42fe22ac033448df061d22e43f47bfb9b3a58c833d7948c60d4b8158d85302a"
     end
     on_intel do
       url "https://github.com/Skyxim/agent-switch/releases/download/v#{version}/ags-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "27a963dea667241eee9381373b35bac6aeda8f5aae02a687295050d267a9749d"
+      sha256 "402a4d3b53b84ae7fbf2e31bfd4df8568a7e2b8913f458ed42c7e80420e70cc4"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Skyxim/agent-switch/releases/download/v#{version}/ags-#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "71b45aa0465ebcb7e1dccf5227f3c59aa2c0a84e74768d4a9430502dd85fc36a"
+      sha256 "9e6d8b70a6ff976a0a694597778f81ceceaf652f2a434e1b85292cd8cb1d2d4e"
     end
     on_intel do
       url "https://github.com/Skyxim/agent-switch/releases/download/v#{version}/ags-#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "2c5e79e7ede6749dcae100bde2e56e8ba541cf264a6c46638f32b59d179f045d"
+      sha256 "a75cdeaf50bf64cc68cb07f66d4f941de4477f2405fb5d96620aa768af3a764e"
     end
   end
 
